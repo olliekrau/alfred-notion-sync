@@ -1,0 +1,19 @@
+{
+  "name": "alfred-notion-webhook",
+  "version": "1.0.0",
+  "description": "Meet Alfred → Notion CRM sync webhook for LinkedIn outreach pipeline",
+  "main": "api/webhook.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel deploy --prod",
+    "test": "echo \"Add tests here\""
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": "24.x"
+  }
+}
